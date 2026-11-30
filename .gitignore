@@ -1,0 +1,8 @@
+# Publish only the final report and its reading editions.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/README.en.md
+!/ai_civilization_2025_2100_council_report.json
+!/docs/
