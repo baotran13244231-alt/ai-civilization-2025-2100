@@ -14,7 +14,7 @@ Báo cáo kịch bản song ngữ về công nghệ, kinh tế, tri thức, phá
 | [Phản biện chéo](docs/vi/02-cross-critiques.md) | 20 bài: mỗi vai phản biện bốn vai còn lại. |
 | [Phản hồi và sửa đổi](docs/vi/03-rebuttals.md) | 20 bài đáp lại, mức tiếp thu và thay đổi sau phản biện. |
 | [Danh mục nguồn](docs/vi/04-sources.md) | 44 mục nguồn được bản gốc dẫn lại; không phải danh sách đã được kiểm chứng độc lập trong lần xuất bản này. |
-| [JSON gốc](./ai_civilization_2025_2100_council_report.json) | Dữ liệu Việt–Anh đầy đủ, giữ nguyên từng byte để tải về hoặc xử lý bằng phần mềm. |
+| [JSON](./ai_civilization_2025_2100_council_report.json) | Dữ liệu Việt–Anh đầy đủ để tải về hoặc xử lý bằng phần mềm; hai hiệu chỉnh VI được ghi dưới đây. |
 
 Bản tiếng Anh có cùng cấu trúc tại [English overview](README.en.md).
 
@@ -47,14 +47,14 @@ Một số nguồn và dữ liệu gốc chưa được kiểm chứng độc l�
 ## Xuất xứ và tính toàn vẹn
 
 - Thời điểm tạo do tệp gốc ghi: `2026-11-30T19:18:48.885475+07:00`.
-- JSON là bản gốc được giữ nguyên; các trang Markdown chỉ chuyển cách trình bày, không thêm hoặc sửa luận điểm.
+- So với JSON nguồn tại commit `4f4513b98c1684ecf8fa128d6e5a936da2c2adf8`, bản hiện tại chỉ bổ sung hai câu VI ở `/years/1/domains/economics/argument/vi` (2030, kinh tế) và `/years/5/domains/systems/argument/vi` (2050, hệ thống) để khớp EN; mọi trường JSON khác giữ nguyên. Bản đọc VI được đồng bộ hai đoạn tương ứng; nội dung báo cáo EN không đổi.
 - Kiểm tra đóng gói: JSON đọc được; đủ 16 mốc, 80 phần phân tích, 20 phản biện, 20 phản hồi và 44 mục nguồn; các trường văn bản của mỗi ngôn ngữ đều có trong bản đọc tương ứng.
 - Đây là kiểm tra cấu trúc và tính toàn vẹn, không phải kiểm chứng sự đúng đắn của nguồn hoặc chứng nhận khoa học.
 
-SHA-256 của JSON gốc:
+SHA-256 của JSON hiện tại (sau hai hiệu chỉnh VI):
 
 ```text
-eb28e596c9f62d35b437faff81602a68a2f81a7842682023f6f53c58b9341f03
+08cbc91816c34a46dfc41f1b986d765af550ac2e4011c2d161bbd9e521a0dbb2
 ```
 
 ## Phạm vi công khai và quyền sử dụng
@@ -73,6 +73,6 @@ Bản biên tập **1.1.0-local**, được phát triển từ nguồn trong rep
 
 - DOI: [10.5281/zenodo.24714817](https://doi.org/10.5281/zenodo.24714817)
 
-DOI này định danh bản biên tập trên Zenodo, không phải các tệp nguồn giữ nguyên trong repository. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
+DOI này định danh bản biên tập trên Zenodo, không phải JSON trong repository với hai hiệu chỉnh VI nêu trên. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
 
-This DOI identifies the edited Zenodo edition, not the unchanged repository source files. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.
+This DOI identifies the edited Zenodo edition, not this repository's JSON with the two VI corrections documented above. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.

@@ -274,7 +274,7 @@ economics sửa cung/cầu; law thêm ủy quyền; philosophy tách chuẩn t�
 
 **Luận điểm**
 
-Giả thuyết cần kiểm là một số nghề số có thể giảm tuyển đầu vào mà tổng việc làm chưa giảm tương ứng; chưa phải xu hướng đã được nhận dạng. Đánh giá triển khai theo nhiệm vụ hoàn tất đạt chuẩn, gồm rà soát, làm lại, thời gian ngừng và khắc phục, không theo giá suy luận riêng. So với cả quy trình cũ và công cụ hẹp hơn, đồng thời xét chu kỳ, điều chỉnh tuyển dụng trước đó, thuê ngoài và phân loại nghề. Nếu tuyển mới và thu nhập phục hồi rộng ở nhóm triển khai sâu, phải thu hẹp dự báo.
+Giả thuyết cần kiểm là một số nghề số có thể giảm tuyển đầu vào mà tổng việc làm chưa giảm tương ứng; chưa phải xu hướng đã được nhận dạng. Đánh giá triển khai theo nhiệm vụ hoàn tất đạt chuẩn, gồm rà soát, làm lại, thời gian ngừng và khắc phục, không theo giá suy luận riêng. So với cả quy trình cũ và công cụ hẹp hơn, đồng thời xét chu kỳ, điều chỉnh tuyển dụng trước đó, thuê ngoài và phân loại nghề. Nếu tuyển mới và thu nhập phục hồi rộng ở nhóm triển khai sâu, phải thu hẹp dự báo. Báo cáo độ phủ của các phân nhóm và mức độ bất định, đồng thời giữ lại các cách giải thích theo chu kỳ khi bằng chứng chưa cho phép phân biệt.
 
 **Giả định**
 
@@ -1028,7 +1028,7 @@ systems đòi văn hóa ngoài tệp; economics thêm động lực doanh thu; p
 
 **Luận điểm**
 
-Điểm rà soát, không lịch phát minh: nếu AI thành dịch vụ nền, công suất dự phòng cần gắn chức năng được cộng đồng lựa chọn. Khuyến nghị: cơ quan có thẩm quyền cùng người bị ảnh hưởng xác định ưu tiên, bên trả phí và đơn vị giữ nghĩa vụ liên tục. Ngân sách, phí hoặc nghĩa vụ nhà cung cấp có gánh nặng khác nhau; không cơ chế nào mặc định công bằng. So dự phòng với phương án đơn giản hơn dưới nhiều giả định tổn thất, không bịa xác suất đuôi. Người phụ thuộc thiết bị hỗ trợ cần tiếng nói; khiếu nại và chứng cứ phải còn dùng được lúc dịch vụ giảm.
+Điểm rà soát, không lịch phát minh: nếu AI thành dịch vụ nền, công suất dự phòng cần gắn chức năng được cộng đồng lựa chọn. Khuyến nghị: cơ quan có thẩm quyền cùng người bị ảnh hưởng xác định ưu tiên, bên trả phí và đơn vị giữ nghĩa vụ liên tục. Ngân sách, phí hoặc nghĩa vụ nhà cung cấp có gánh nặng khác nhau; không cơ chế nào mặc định công bằng. So dự phòng với phương án đơn giản hơn dưới nhiều giả định tổn thất, không bịa xác suất đuôi. Người phụ thuộc thiết bị hỗ trợ cần tiếng nói; khiếu nại và chứng cứ phải còn dùng được lúc dịch vụ giảm. Tính liên tục của dịch vụ là một cam kết giá trị còn tranh luận, không phải hệ quả tự động của tối ưu hóa kỹ thuật.
 
 **Giả định**
 

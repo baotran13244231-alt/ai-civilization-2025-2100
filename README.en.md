@@ -14,7 +14,7 @@ A bilingual scenario report on technology, economics, knowledge, law, and societ
 | [Cross-critiques](docs/en/02-cross-critiques.md) | 20 critiques: each role critiques the other four. |
 | [Rebuttals and revisions](docs/en/03-rebuttals.md) | 20 responses, assessments, and resulting changes. |
 | [Source registry](docs/en/04-sources.md) | 44 source entries reported by the original document; not a list independently verified during this publication. |
-| [Original JSON](./ai_civilization_2025_2100_council_report.json) | Complete Vietnamese–English data, preserved byte for byte for download or programmatic use. |
+| [JSON](./ai_civilization_2025_2100_council_report.json) | Complete Vietnamese–English data for download or programmatic use; two VI corrections are documented below. |
 
 ## Main arguments
 
@@ -45,14 +45,14 @@ Some sources and underlying datasets were not independently rechecked during int
 ## Provenance and integrity
 
 - Generation timestamp recorded in the original: `2026-11-30T19:18:48.885532+07:00`.
-- The JSON is unchanged. Markdown editions change presentation only, not the report's arguments.
+- Compared with the source JSON at commit `4f4513b98c1684ecf8fa128d6e5a936da2c2adf8`, this version only appends two missing Vietnamese sentences at `/years/1/domains/economics/argument/vi` (2030, economics) and `/years/5/domains/systems/argument/vi` (2050, systems) to match the existing English; all other JSON fields are unchanged. The Vietnamese reading edition is synchronized at the two corresponding passages; English report text is unchanged.
 - Packaging checks cover valid JSON; 16 milestones, 80 domain entries, 20 critiques, 20 rebuttals, and 44 source entries; and preservation of every localized text field in its corresponding reading edition.
 - These are structural and integrity checks, not factual verification or scientific certification.
 
-SHA-256 of the original JSON:
+SHA-256 of the current JSON (after the two VI corrections):
 
 ```text
-eb28e596c9f62d35b437faff81602a68a2f81a7842682023f6f53c58b9341f03
+08cbc91816c34a46dfc41f1b986d765af550ac2e4011c2d161bbd9e521a0dbb2
 ```
 
 ## Publication scope and reuse
@@ -71,4 +71,4 @@ The edited edition **1.1.0-local**, derived from the source in this repository, 
 
 - DOI: [10.5281/zenodo.24714817](https://doi.org/10.5281/zenodo.24714817)
 
-This DOI identifies the edited Zenodo edition, not the unchanged source files in this repository. For the edited text, cite the Zenodo edition; for exact source provenance, also cite the relevant Git commit. The Zenodo edition's rights statement does not change the reuse terms of this repository or third-party material.
+This DOI identifies the edited Zenodo edition, not this repository's JSON with the two VI corrections documented above. For the edited text, cite the Zenodo edition; for exact source provenance, also cite the relevant Git commit. The Zenodo edition's rights statement does not change the reuse terms of this repository or third-party material.
