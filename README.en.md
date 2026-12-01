@@ -64,3 +64,11 @@ No reuse license has been selected for this publication. Public access should no
 ## Corrections and discussion
 
 [Open an issue](https://github.com/baotran13244231-alt/ai-civilization-2025-2100/issues) with the milestone, expert role, relevant passage, and supporting evidence or argument. Do not post personal data or secrets in public issues.
+
+## Edited edition on Zenodo
+
+The edited edition **1.1.0-local**, derived from the source in this repository, is archived on Zenodo:
+
+- DOI: [10.5281/zenodo.24714817](https://doi.org/10.5281/zenodo.24714817)
+
+This DOI identifies the edited Zenodo edition, not the unchanged source files in this repository. For the edited text, cite the Zenodo edition; for exact source provenance, also cite the relevant Git commit. The Zenodo edition's rights statement does not change the reuse terms of this repository or third-party material.
