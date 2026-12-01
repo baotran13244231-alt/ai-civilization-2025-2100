@@ -66,3 +66,13 @@ Lần xuất bản này chưa chọn giấy phép tái sử dụng. Không suy r
 ## Góp ý hoặc báo lỗi
 
 [Mở issue](https://github.com/baotran13244231-alt/ai-civilization-2025-2100/issues) và ghi rõ mốc năm, vai chuyên gia, đoạn liên quan cùng nguồn hoặc lập luận đối chiếu. Vui lòng không đưa dữ liệu cá nhân hay bí mật vào issue công khai.
+
+## Bản biên tập trên Zenodo / Edited edition on Zenodo
+
+Bản biên tập **1.1.0-local**, được phát triển từ nguồn trong repository này, đã được lưu trên Zenodo. The edited edition **1.1.0-local**, derived from this repository, is archived on Zenodo.
+
+- DOI: [10.5281/zenodo.24714817](https://doi.org/10.5281/zenodo.24714817)
+
+DOI này định danh bản biên tập trên Zenodo, không phải các tệp nguồn giữ nguyên trong repository. Khi sử dụng nội dung đã biên tập, trích dẫn bản Zenodo; khi cần xác định chính xác nguồn, dẫn thêm commit Git tương ứng. Phạm vi quyền của bản Zenodo không thay đổi điều kiện tái sử dụng của repository hoặc tài liệu bên thứ ba.
+
+This DOI identifies the edited Zenodo edition, not the unchanged repository source files. Cite the Zenodo edition for the edited text and the relevant Git commit for exact source provenance. The Zenodo rights statement does not change this repository's or third-party reuse terms.
